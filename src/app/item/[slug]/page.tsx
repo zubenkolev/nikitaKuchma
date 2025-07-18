@@ -28,7 +28,7 @@ export default async function PostPage({
           <p className="text-neutral-300 text-base mb-5 ">{post.description}</p>
         )}
       </div>
-      {post.images?.map((image:any, index:any) => {
+      {post.images?.map((image: SanityImageSource, index: number) => {
         const postImageUrl = urlFor(image)?.url();
         return (
           postImageUrl && (

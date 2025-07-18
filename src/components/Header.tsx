@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 function Header() {
   return (
@@ -18,8 +19,8 @@ function Header() {
 
         <div className="flex justify-center gap-3 items-center sm:justify-end mt-2 sm:mt-0">
           <div className="text-neutral-400 flex items-center gap-2">
-              <a href="https://www.artstation.com/nikitakuchma" className='flex justify-center items-center'><img src="/artstation-brands.svg" className = "h-6 w-6 pointer transition-all duration-300 hover:scale-110"alt="artstation" /> </a>
-              <a href="https://www.linkedin.com/in/nikita-kuchma" className='flex justify-center items-center'><img src="/linkedin-brands.svg" className = "h-6 w-6 pointer transition-all duration-300 hover:scale-110"alt="linkedin" /> </a>
+              <a href="https://www.artstation.com/nikitakuchma" className='flex justify-center items-center'><Image src="/artstation-brands.svg" className = "h-6 w-6 pointer transition-all duration-300 hover:scale-110" width={24} height={24}  alt="artstation" /> </a>
+              <a href="https://www.linkedin.com/in/nikita-kuchma" className='flex justify-center items-center'><Image src="/linkedin-brands.svg" className = "h-6 w-6 pointer transition-all duration-300 hover:scale-110" width={24} height={24}  alt="linkedin" /> </a>
           </div>
           <Link href="/contact">
             <p className="text-lg  group relative w-max">

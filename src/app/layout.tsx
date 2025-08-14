@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Nikita Kuchma",
-  description: "Nikita Kuchma",
+  description: "Nikita Kuchma Concept design",
 };
 
 export default function RootLayout({

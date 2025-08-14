@@ -10,10 +10,10 @@ function Header() {
 
         <div className="flex flex-col justify-center items-center">
           <Link href="/">
-            <p className="text-3xl font-light uppercase text-neutral-300">nikita<span className="font-bold">kuchma</span></p>
+            <h2 className="text-3xl font-light uppercase text-neutral-300">nikita<span className="font-bold">kuchma</span></h2>
           </Link>
           <Link href="/">
-            <p className="text-xl uppercase text-neutral-500">Concept Design</p>
+            <h1 className="text-xl uppercase text-neutral-500">Concept Design</h1>
           </Link>
         </div>
 

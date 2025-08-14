@@ -36,7 +36,7 @@ export default async function PostPage({
               key={index}
               src={postImageUrl}
               alt={`Image ${index + 1} of ${post.title}`}
-              className="aspect-video mb-4"
+              className=" mb-4"
             />
           )
         );

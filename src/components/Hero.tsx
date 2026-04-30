@@ -11,7 +11,7 @@ async function Hero() {
           py-24 sm:py-32 md:py-40 lg:py-52
         "
         >
-          I’m Nikita, an <br />
+          I’m Nikita, a <br />
           <span className="text-[#f4fa94]">concept designer</span>
         </h1>
       </div>
